@@ -10,11 +10,10 @@ A zero-dependency Mini-C compiler front-end and intermediate code generator in w
 
 | Name | Student Code |
 | --- | --- |
-| Team Member 1 | `ROLL/ID/01` |
-| Team Member 2 | `ROLL/ID/02` |
-| Team Member 3 | `ROLL/ID/03` |
-| Team Member 4 | `ROLL/ID/04` |
-| Team Member 5 | `ROLL/ID/05` |
+| Amarnath Bhakat | `BWU/BTS/24/391` |
+| Souptik Biswas | `BWU/BTS/24/392` |
+| Sapna Kumari | `BWU/BTS/24/393` |
+| Lalita Kumari | `BWU/BTS/24/665` |
 
 ---
 
